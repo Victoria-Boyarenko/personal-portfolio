@@ -1,2 +1,4 @@
 # Contributor instructions
 Keep React/Vite JavaScript, static hash navigation, relative build paths, and no backend. Keep RU/KZ/EN translations in sync; default RU and persist only language preference. Preserve semantic HTML, keyboard support, reduced motion and responsive layout. Do not invent personal details, academic subjects, achievements, links or technology stacks. Use only original or licensed images with meaningful alt text. Do not add analytics, private identifiers, credentials or contact forms. Run npm run build after changes and manually check navigation and language switching. Document any new setup requirements in README.
+
+Keep semester status and all three subject translations synchronized. Use ExpandCard for accessible expandable sections; preserve reduced-motion behavior. Never replace an existing repository's Git history when distributing updates.

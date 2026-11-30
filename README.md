@@ -28,4 +28,9 @@ Upload **the contents of dist/** to the InfinityFree domain's document root (usu
 Check all six routes, direct hash URLs, browser back/forward, language switching without page change, persistence after reload, mobile menu, keyboard focus, reduced motion, and gallery dialog Escape/focus restoration once images are added. Verify translations and public links before publishing.
 
 ## Known limitations
-Exact previously approved semester subjects and personal descriptions were not available; the introduction is a conservative draft and semester 1–5 containers are empty. Unverified project technology stacks and contact links are omitted. No photographs supplied. No automated browser tests included.
+Unverified project technology stacks and contact links are omitted. No photographs supplied. No automated browser tests included.
+
+## Version 2 updates
+Five academic semesters now contain the supplied subjects in all three languages. The current semester is explicitly marked in `src/content/data.js`; update this flag when the academic year changes. Education, semesters and achievements use the reusable animated ExpandCard component. Future plans and achievements have individual icons. Project descriptions and contact placeholders remain editable. Russian and Kazakh subject translations are descriptive translations, not verified official transcript titles.
+
+To update an existing Git repository, back up or commit local edits, then merge the changed source files into the existing folder (do not replace the repository or its .git directory). Review `git diff` before committing. Keep local photos, links and other personal edits.

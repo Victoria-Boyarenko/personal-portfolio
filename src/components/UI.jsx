@@ -3,6 +3,16 @@ import {Home,GraduationCap,Code2,Palette,Compass,Mail,Menu,X,ArrowUpRight} from 
 export const routes=['home','education','skills','hobbies','plans','contact'];
 export const icons=[Home,GraduationCap,Code2,Palette,Compass,Mail];
 export function Header({t,lang,setLang,page}){const [open,setOpen]=useState(false);useEffect(()=>setOpen(false),[page]);return <header><div className="navwrap"><a className="brand" href="#/home">VB<span>.</span></a><nav aria-label={t.menu} className={open?'nav open':'nav'}>{routes.map((r,i)=><a key={r} href={'#/'+r} aria-current={page===r?'page':undefined} onClick={()=>setOpen(false)}>{t.nav[i]}</a>)}</nav><div className="languages" role="group" aria-label={t.language}>{['kz','ru','en'].map(l=><button key={l} aria-pressed={lang===l} onClick={()=>setLang(l)}>{l.toUpperCase()}</button>)}</div><button className="hamburger" aria-label={t.menu} aria-expanded={open} onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div></header>}
-export function PageTitle({title,index}){return <div className="pageheading"><span className="eyebrow">PORTFOLIO / 0{index+1}</span><h1>{title}</h1></div>}
+export function PageTitle({title}){return <div className="pageheading"><h1>{title}</h1></div>}
 export function External({href,children}){return <a className="external" href={href} target="_blank" rel="noopener noreferrer">{children}<ArrowUpRight size={16}/></a>}
 export function Gallery({items,lang,t}){const [selected,setSelected]=useState(null);const dialog=useRef(null);const trigger=useRef(null);useEffect(()=>{if(selected)dialog.current?.showModal()},[selected]);if(!items.length)return null;return <><h2>{t.gallery}</h2><div className="grid">{items.map((item,i)=><button className="gallerybutton" key={i} onClick={e=>{trigger.current=e.currentTarget;setSelected(item)}}><img src={item.src} alt={item.alt[lang]}/></button>)}</div><dialog ref={dialog} onClose={()=>{setSelected(null);trigger.current?.focus()}}>{selected&&<><button onClick={()=>dialog.current.close()} aria-label={t.close}><X/></button><img src={selected.src} alt={selected.alt[lang]}/></>}</dialog></>}
+
+// Native button semantics; inert prevents focus inside collapsed content.
+export function ExpandCard({title,children,initialOpen=false,className=''}){
+ const [open,setOpen]=useState(initialOpen);
+ const id=React.useId();
+ return <section className={'card expandcard '+className}>
+  <h3 className="expandheading"><button type="button" aria-expanded={open} aria-controls={id} onClick={()=>setOpen(v=>!v)}>{title}<span className="chevron" aria-hidden="true">⌄</span></button></h3>
+  <div id={id} className={'expandbody '+(open?'expanded':'')} inert={!open} aria-hidden={!open}><div className="expandinner">{children}</div></div>
+ </section>
+}
