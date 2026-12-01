@@ -9,3 +9,8 @@ Version 4: keep only the profile photograph; do not render project or hobby gall
 
 ## Version 4.1 maintenance
 Keep project translations aligned with stable project IDs/order. Never substitute a summary for a missing full description. Keep repository anchors outside disclosure buttons. Preserve independent expansion state and the responsive natural-height measurement. Do not add galleries or screenshots. Verify all languages and the production build before release.
+
+
+## Version 4.2
+
+Preserve the approved Version 4.1 design. Email copy feedback is a localized, non-layout-shifting tooltip with a green check on success, a two-second reset and timer cleanup on unmount. AIPLUS displays only the UNT preparation activity. Further Education uses a lavender border; Future Plans remain tag-free. Contact introduction uses 20px desktop and 18px mobile text.

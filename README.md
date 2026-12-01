@@ -43,3 +43,8 @@ Updated icon palettes, compact achievements, section waves, contact clipboard co
 
 ## Version 4.1
 Project disclosure headers are measured at their natural content height on desktop; links are separate anchors in the card footer. Expanded cards replace summaries and abbreviated tags with full details. Project and hobby translations are maintained in `src/translations/projectDetails.js` and `hobbyDetails.js`. The profile photo remains the only displayed image. Test all languages, card heights, independent expansion, links, clipboard and mobile widths locally before deployment. Run `npm install`, `npm run dev`, and `npm run build` as appropriate.
+
+
+## Version 4.2
+
+Preserve the approved Version 4.1 design. Email copy feedback is a localized, non-layout-shifting tooltip with a green check on success, a two-second reset and timer cleanup on unmount. AIPLUS displays only the UNT preparation activity. Further Education uses a lavender border; Future Plans remain tag-free. Contact introduction uses 20px desktop and 18px mobile text.

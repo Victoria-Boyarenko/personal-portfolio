@@ -118,9 +118,7 @@ export const extra={
         "Алматы, Казахстан"
       ],
       [
-        "Дополнительное образование",
-        "Подготовка к ЕНТ",
-        "Алматы, Казахстан"
+        "Подготовка к ЕНТ."
       ],
       [
         "Бакалавриат",
@@ -148,7 +146,7 @@ export const extra={
     "emailDesc": "Для профессионального общения и учебных вопросов.",
     "privacyTitle": "Конфиденциальность",
     "copyEmail": "Скопировать почту",
-    "copied": "Скопировано",
+    "copied": "Скопировано!",
     "copyError": "Не удалось скопировать",
     "githubLink": "Посмотреть на GitHub",
     "achievementSubs": [
@@ -201,9 +199,7 @@ export const extra={
         "Almaty, Kazakhstan"
       ],
       [
-        "Additional education",
-        "Preparation for the UNT",
-        "Almaty, Kazakhstan"
+        "Preparation for the Unified National Testing (UNT)."
       ],
       [
         "Bachelor’s degree",
@@ -295,7 +291,7 @@ export const extra={
     "emailDesc": "For professional communication and academic questions.",
     "privacyTitle": "Privacy",
     "copyEmail": "Copy email",
-    "copied": "Copied",
+    "copied": "Copied!",
     "copyError": "Could not copy",
     "githubLink": "View on GitHub",
     "achievementSubs": [
@@ -348,9 +344,7 @@ export const extra={
         "Алматы, Қазақстан"
       ],
       [
-        "Қосымша білім",
-        "ҰБТ-ға дайындық",
-        "Алматы, Қазақстан"
+        "ҰБТ-ға дайындық."
       ],
       [
         "Бакалавриат",
@@ -442,7 +436,7 @@ export const extra={
     "emailDesc": "Кәсіби байланыс пен оқу мәселелері үшін.",
     "privacyTitle": "Құпиялылық",
     "copyEmail": "Поштаны көшіру",
-    "copied": "Көшірілді",
+    "copied": "Көшірілді!",
     "copyError": "Көшіру мүмкін болмады",
     "githubLink": "GitHub-та көру",
     "achievementSubs": [
