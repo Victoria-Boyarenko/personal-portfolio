@@ -37,3 +37,6 @@ To update an existing Git repository, back up or commit local edits, then merge 
 
 ## Version 3
 Expansion state is held in React context and resets on reload. Content lives in `src/content/data.js` and `src/translations/extra.js`. Gallery maps accept arrays of `{src, alt: {ru,en,kz}}` entries; import approved local assets first. Project screenshots are omitted pending privacy/copyright review. Review every linked repository for secrets and personal data before publication. Detailed project features currently appear only in English; Russian and Kazakh summaries are available. Run `npm install`, `npm run dev`, `npm run build`. Merge files into your existing repository without replacing `.git` or your existing lockfile.
+
+## Version 4
+Updated icon palettes, compact achievements, section waves, contact clipboard controls and profile sizing. The profile is the only public photograph; hobby and project galleries are not rendered. Run npm run build and test all languages before deployment.

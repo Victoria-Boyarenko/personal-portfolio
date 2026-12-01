@@ -4,3 +4,5 @@ Keep React/Vite JavaScript, static hash navigation, relative build paths, and no
 Keep semester status and all three subject translations synchronized. Use ExpandCard for accessible expandable sections; preserve reduced-motion behavior. Never replace an existing repository's Git history when distributing updates.
 
 Use stable contentId values for expansion context. Keep gallery arrays empty until images are approved. Do not publish sensitive screenshots or credentials. Complete localized project details before public release.
+
+Version 4: keep only the profile photograph; do not render project or hobby galleries. Keep expansion state in React and language in LocalStorage.
