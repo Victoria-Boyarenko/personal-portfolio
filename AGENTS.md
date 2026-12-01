@@ -6,3 +6,6 @@ Keep semester status and all three subject translations synchronized. Use Expand
 Use stable contentId values for expansion context. Keep gallery arrays empty until images are approved. Do not publish sensitive screenshots or credentials. Complete localized project details before public release.
 
 Version 4: keep only the profile photograph; do not render project or hobby galleries. Keep expansion state in React and language in LocalStorage.
+
+## Version 4.1 maintenance
+Keep project translations aligned with stable project IDs/order. Never substitute a summary for a missing full description. Keep repository anchors outside disclosure buttons. Preserve independent expansion state and the responsive natural-height measurement. Do not add galleries or screenshots. Verify all languages and the production build before release.

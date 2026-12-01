@@ -40,3 +40,6 @@ Expansion state is held in React context and resets on reload. Content lives in 
 
 ## Version 4
 Updated icon palettes, compact achievements, section waves, contact clipboard controls and profile sizing. The profile is the only public photograph; hobby and project galleries are not rendered. Run npm run build and test all languages before deployment.
+
+## Version 4.1
+Project disclosure headers are measured at their natural content height on desktop; links are separate anchors in the card footer. Expanded cards replace summaries and abbreviated tags with full details. Project and hobby translations are maintained in `src/translations/projectDetails.js` and `hobbyDetails.js`. The profile photo remains the only displayed image. Test all languages, card heights, independent expansion, links, clipboard and mobile widths locally before deployment. Run `npm install`, `npm run dev`, and `npm run build` as appropriate.

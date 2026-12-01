@@ -9,11 +9,12 @@ export function Gallery({items,lang,t}){const [selected,setSelected]=useState(nu
 
 // Native button semantics; inert prevents focus inside collapsed content.
 export const ExpansionContext=React.createContext(null);
-export function ExpandCard({title,children,contentId,className=''}){
+export function ExpandCard({title,children,contentId,className='',footer}){
  const [states,setStates]=React.useContext(ExpansionContext); const open=!!states[contentId]; const setOpen=()=>setStates(v=>({...v,[contentId]:!v[contentId]}));
  const id=React.useId();
  return <section className={'card expandcard '+className}>
   <h3 className="expandheading"><button type="button" aria-expanded={open} aria-controls={id} onClick={setOpen}>{title}<span className="chevron" aria-hidden="true">⌄</span></button></h3>
   <div id={id} className={'expandbody '+(open?'expanded':'')} inert={!open} aria-hidden={!open}><div className="expandinner">{children}</div></div>
+  {footer}
  </section>
 }
