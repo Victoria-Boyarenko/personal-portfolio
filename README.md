@@ -1,50 +1,55 @@
-# Victoriya Boyarenko — Portfolio
-React + Vite + JavaScript + Lucide. No backend. Russian by default; Kazakh and English available.
+# Victoriya Boyarenko — Personal Portfolio
 
-## Run locally
-Open this folder (the one containing package.json) in VS Code. In Terminal run:
+An educational personal portfolio built with React and Vite. Version 4.3 is a technical maintenance release; the approved light-blue design is unchanged.
 
-```bash
+## Functionality
+
+Six pages: Home, Education, Skills and Projects, Hobbies and Achievements, Future Plans, and Contact. The site includes 29 academic subject entries, 12 projects, seven hobbies, six achievements and four future plans. Russian is the default; Kazakh and English are available instantly. Language preference is stored in LocalStorage. Independent expandable cards retain state during navigation and language switching, but reset on reload. Contact includes GitHub, mailto and temporary clipboard feedback.
+
+## Stack and local development
+
+React 19, Vite 6, JavaScript/JSX, CSS and Lucide React. Development versions reported by the project owner: Node.js v24.13.1 and npm v11.8.0.
+
+```sh
 npm install
 npm run dev
-```
-Open the URL printed by Vite (usually http://localhost:5173). Stop with Ctrl+C.
-
-## Build and deploy
-```bash
 npm run build
 npm run preview
+npm audit
 ```
-Upload **the contents of dist/** to the InfinityFree domain's document root (usually htdocs), not the source folder. Keep the assets folder intact. Hash navigation and relative asset paths avoid server rewrite requirements. No Node server is needed on hosting.
 
-## Update content
-- `src/content/data.js`: public GitHub URL, university email, photo, verified subjects, project links and technologies, gallery. Null/empty values are intentionally unpublished. Import original images from `src/assets/` and assign the imported variable to photo or gallery src. Add translated alt text to gallery items.
-- `src/translations/index.js`: all page copy in RU/KZ/EN. The Kazakh UI selector uses KZ, HTML language uses kk.
-- `src/pages/index.jsx`: six page components.
-- `src/components/UI.jsx`: navigation and reusable UI.
-- `src/styles/main.css`: responsive styling.
+Use `npm ci` instead of `npm install` when a consistent lockfile is available. Preserve the existing local lockfile when updating this archive.
 
-## Manual checks
-Check all six routes, direct hash URLs, browser back/forward, language switching without page change, persistence after reload, mobile menu, keyboard focus, reduced motion, and gallery dialog Escape/focus restoration once images are added. Verify translations and public links before publishing.
+## Structure and translations
 
-## Known limitations
-Unverified project technology stacks and contact links are omitted. No photographs supplied. No automated browser tests included.
+- `src/main.jsx`: application state, hash navigation, language persistence.
+- `src/components/UI.jsx`: shared navigation, expandable cards and inactive Gallery.
+- `src/pages/index.jsx`: six pages and project alignment.
+- `src/content/data.js`: profile, skills, official semester names, English project details, links and inactive gallery data.
+- `src/translations/index.js`: canonical interface, education, achievements, plans and contact strings; composes hobby data once.
+- `src/translations/hobbyDetails.js`: complete localized hobby titles, descriptions and lists.
+- `src/translations/projectDetails.js`: localized project summaries, Russian and Kazakh descriptions, features, contributions and metadata labels.
+- `src/styles/main.css`: responsive layout, animations and styles.
+- `src/assets/profile.jpg`, `public/favicon.svg`: local assets.
 
-## Version 2 updates
-Five academic semesters now contain the supplied subjects in all three languages. The current semester is explicitly marked in `src/content/data.js`; update this flag when the academic year changes. Education, semesters and achievements use the reusable animated ExpandCard component. Future plans and achievements have individual icons. Project descriptions and contact placeholders remain editable. Russian and Kazakh subject translations are descriptive translations, not verified official transcript titles.
+Keep stable content IDs and equivalent translation keys and array lengths. Official course names remain in `data.js`. English full project descriptions and features also remain there.
 
-To update an existing Git repository, back up or commit local edits, then merge the changed source files into the existing folder (do not replace the repository or its .git directory). Review `git diff` before committing. Keep local photos, links and other personal edits.
+## Accessibility and privacy
 
-## Version 3
-Expansion state is held in React context and resets on reload. Content lives in `src/content/data.js` and `src/translations/extra.js`. Gallery maps accept arrays of `{src, alt: {ru,en,kz}}` entries; import approved local assets first. Project screenshots are omitted pending privacy/copyright review. Review every linked repository for secrets and personal data before publication. Detailed project features currently appear only in English; Russian and Kazakh summaries are available. Run `npm install`, `npm run dev`, `npm run build`. Merge files into your existing repository without replacing `.git` or your existing lockfile.
+Semantic headings, native expandable buttons with stable accessible names and unique controlled panel IDs, keyboard focus indicators, decorative icon hiding, language attributes, reduced-motion support and localized clipboard feedback. No registration, backend, analytics or contact form is included. LocalStorage stores only language preference. Hosting providers may process technical request information.
 
-## Version 4
-Updated icon palettes, compact achievements, section waves, contact clipboard controls and profile sizing. The profile is the only public photograph; hobby and project galleries are not rendered. Run npm run build and test all languages before deployment.
+The Gallery component, gallery data and styles are intentionally retained but inactive and outside the current university assignment. Only the supplied profile photograph is displayed. Do not activate galleries or add images without approval.
 
-## Version 4.1
-Project disclosure headers are measured at their natural content height on desktop; links are separate anchors in the card footer. Expanded cards replace summaries and abbreviated tags with full details. Project and hobby translations are maintained in `src/translations/projectDetails.js` and `hobbyDetails.js`. The profile photo remains the only displayed image. Test all languages, card heights, independent expansion, links, clipboard and mobile widths locally before deployment. Run `npm install`, `npm run dev`, and `npm run build` as appropriate.
+## InfinityFree deployment
 
+Run `npm run build`, then `npm run preview` to verify the output. Upload the **contents** of `dist/` to the hosting account's website document root (typically `htdocs`) using its file manager or FTP. Keep `index.html` and generated assets together. The relative Vite base and hash navigation support static hosting without server routing rules. Test the actual hosted URL, navigation, refresh, language persistence and clipboard copying over HTTPS. Do not upload source files, node_modules or Git metadata. No deployed URL is asserted here.
 
-## Version 4.2
+## Assets and third-party libraries
 
-Preserve the approved Version 4.1 design. Email copy feedback is a localized, non-layout-shifting tooltip with a green check on success, a two-second reset and timer cleanup on unmount. AIPLUS displays only the UNT preparation activity. Further Education uses a lavender border; Future Plans remain tag-free. Contact introduction uses 20px desktop and 18px mobile text.
+The profile photograph was supplied by the portfolio owner; this release preserves its bytes. The local VB favicon is included in the project. React, React DOM, Vite, the Vite React plugin and Lucide React are declared in package.json; consult installed package licence notices for their terms. No project-wide licence or additional asset ownership claim is asserted.
+
+## Version history
+
+- V1–V3: initial portfolio, multilingual content, project and hobby expansion.
+- V4–V4.2: approved design refinements, translation and layout corrections, contact feedback.
+- V4.3: translation consolidation, accessibility semantics, intrinsic image dimensions and documentation.
