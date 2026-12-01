@@ -1,0 +1,48 @@
+
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+top to bottom direction
+
+title Personal Portfolio - Sitemap
+
+rectangle "Personal Portfolio" as Portfolio
+
+rectangle "Home" as Home
+rectangle "Education" as Education
+rectangle "Skills & Projects" as Skills
+rectangle "Hobbies & Achievements" as Interests
+rectangle "Future Plans" as Future
+rectangle "Contact" as Contact
+
+rectangle "Education Timeline" as Timeline
+rectangle "Technical Skills" as TechSkills
+rectangle "Academic Subjects" as Subjects
+rectangle "Projects" as Projects
+rectangle "Hobbies" as HobbyList
+rectangle "Achievements" as Awards
+rectangle "Career and Study Plans" as Plans
+rectangle "GitHub" as GitHub
+rectangle "University Email" as Email
+rectangle "Privacy Statement" as Privacy
+
+Portfolio --> Home
+Portfolio --> Education
+Portfolio --> Skills
+Portfolio --> Interests
+Portfolio --> Future
+Portfolio --> Contact
+
+Education --> Timeline
+Skills --> TechSkills
+Skills --> Subjects
+Skills --> Projects
+Interests --> HobbyList
+Interests --> Awards
+Future --> Plans
+Contact --> GitHub
+Contact --> Email
+Contact --> Privacy
+
+@enduml

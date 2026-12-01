@@ -1,0 +1,47 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam componentStyle uml2
+skinparam defaultFontName Arial
+
+title Personal Portfolio - Component Diagram
+
+actor Visitor
+
+node "InfinityFree Hosting" {
+    artifact "Static Production Build" as Build
+}
+
+node "Web Browser" {
+    component "React Application" as App
+    component "Hash-based Navigation" as Router
+    component "Shared UI Components" as UI
+    component "Page Components" as Pages
+    component "Language Management" as Lang
+    component "Translation Files" as Translations
+    component "Content Data" as Data
+    component "CSS Styles" as CSS
+    component "Browser localStorage" as Storage
+}
+
+Visitor --> App
+Build ..> App : serves static assets
+
+App --> Router
+App --> UI
+App --> Pages
+App --> Lang
+
+Router --> Pages
+Pages --> UI
+Pages --> Data
+Pages --> Translations
+UI --> Translations
+
+Lang --> Translations
+Lang --> Storage : read / write
+
+UI ..> CSS
+Pages ..> CSS
+
+@enduml
